@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T11:09:23+00:00",
+  "generated_at": "2026-12-28T07:31:19+00:00",
   "valid_days": 7,
   "method": "global order uses average tied rank by city and horizon using a temperature+precipitation+wind-only general-ranking composite (icon/weather-phenomena/thunderstorm/fog are categorical diagnostics, never part of general ranking); city orders use category errors by horizon; regional orders average those per-city category errors within each ARSO region and break ties by the global order; `overall`/`overall_order` rank by the mean rank across the 1-10h and 11-48h buckets and all three categories, weighted precipitation 1.3 / temperature 1.0 / wind 0.8, excluding precipitation-only sources; hourly precipitation base score is the absolute difference between 0-5 forecast/observed precipitation categories, discounted up to 50% for a matching mm sum in the +-1h (3-hour, t-1/t/t+1) window; dry/dry hours (no rain forecast or observed) are excluded from scoring; long-range daily precipitation uses MAE; the precipitation-probabilities evidence is NOT published here (it lives in the HTML report) -- it was never a ranking input and grew past GitHub's upload limit",
   "horizon_buckets": [
@@ -9,7 +9,7 @@
     "11-48h",
     "3-5 dni"
   ],
-  "sample_total": 1459336,
+  "sample_total": 1466229,
   "source_order": [
     "icon_eu",
     "best_match",
@@ -43,98 +43,98 @@
       "label": "Open-Meteo - optimiziran",
       "average_rank": 3.033,
       "ranked_contexts": 30,
-      "samples": 54299
+      "samples": 54719
     },
     {
       "source_id": "icon_eu",
       "label": "Open-Meteo - DWD ICON EU",
       "average_rank": 3.033,
       "ranked_contexts": 30,
-      "samples": 125887
+      "samples": 126307
     },
     {
       "source_id": "icon_d2",
       "label": "Open-Meteo - DWD ICON D2",
       "average_rank": 3.35,
       "ranked_contexts": 20,
-      "samples": 126057
+      "samples": 126477
     },
     {
       "source_id": "meteoswiss_icon_ch1",
       "label": "Open-Meteo - MeteoSwiss ICON CH1",
-      "average_rank": 4.667,
+      "average_rank": 4.633,
       "ranked_contexts": 30,
-      "samples": 125867
+      "samples": 126287
     },
     {
       "source_id": "italia_meteo_arpae_icon_2i",
       "label": "Open-Meteo - ItaliaMeteo ICON 2I",
       "average_rank": 4.733,
       "ranked_contexts": 30,
-      "samples": 119095
+      "samples": 119515
     },
     {
       "source_id": "geosphere_arome_austria",
       "label": "Open-Meteo - GeoSphere AROME Austria",
-      "average_rank": 4.85,
+      "average_rank": 4.9,
       "ranked_contexts": 20,
-      "samples": 125813
+      "samples": 126233
     },
     {
       "source_id": "chmi_aladin_central_europe_2km",
       "label": "Open-Meteo - CHMI Aladin Central Europe 2km",
-      "average_rank": 7.0,
+      "average_rank": 7.033,
       "ranked_contexts": 30,
-      "samples": 86477
+      "samples": 86897
     },
     {
       "source_id": "dmi_harmonie_arome_europe",
       "label": "Open-Meteo - DMI HARMONIE-AROME",
       "average_rank": 7.05,
       "ranked_contexts": 20,
-      "samples": 126087
+      "samples": 126507
     },
     {
       "source_id": "ecmwf_ifs",
       "label": "Open-Meteo - ECMWF IFS HRES 9 km",
-      "average_rank": 7.833,
+      "average_rank": 7.767,
       "ranked_contexts": 30,
-      "samples": 126047
+      "samples": 126467
     },
     {
       "source_id": "arso",
       "label": "ARSO",
       "average_rank": 8.533,
       "ranked_contexts": 30,
-      "samples": 57523
+      "samples": 57953
     },
     {
       "source_id": "ecmwf_ifs025",
       "label": "Open-Meteo - ECMWF IFS 0.25",
       "average_rank": 9.633,
       "ranked_contexts": 30,
-      "samples": 125707
+      "samples": 126127
     },
     {
       "source_id": "gfs_seamless",
       "label": "Open-Meteo - NOAA GFS",
       "average_rank": 10.133,
       "ranked_contexts": 30,
-      "samples": 54299
+      "samples": 54719
     },
     {
       "source_id": "cima_wrf_ol",
       "label": "CIMA WRF-OL 1.5 km",
-      "average_rank": 10.85,
+      "average_rank": 10.9,
       "ranked_contexts": 20,
-      "samples": 30168
+      "samples": 30378
     },
     {
       "source_id": "cima_wrf_da_ita",
       "label": "CIMA WRF-DA-ITA 2.5 km",
       "average_rank": 13.5,
       "ranked_contexts": 20,
-      "samples": 41578
+      "samples": 41958
     }
   ],
   "cities": {
@@ -261,8 +261,8 @@
         ],
         "precipitation": [
           "icon_eu",
-          "best_match",
           "ecmwf_ifs",
+          "best_match",
           "italia_meteo_arpae_icon_2i",
           "chmi_aladin_central_europe_2km",
           "ecmwf_ifs025",
@@ -308,8 +308,8 @@
           "dwd_mosmix",
           "italia_meteo_arpae_icon_2i",
           "meteoswiss_icon_ch1",
-          "chmi_aladin_central_europe_2km",
           "dmi_harmonie_arome_europe",
+          "chmi_aladin_central_europe_2km",
           "icon_eu",
           "ecmwf_ifs025",
           "cima_wrf_ol",
@@ -345,9 +345,9 @@
           "cima_wrf_ol",
           "italia_meteo_arpae_icon_2i",
           "arso",
-          "cima_wrf_da_ita",
           "chmi_aladin_central_europe_2km",
           "dmi_harmonie_arome_europe",
+          "cima_wrf_da_ita",
           "meteoswiss_icon_ch1",
           "ecmwf_ifs",
           "geosphere_arome_austria",
@@ -458,8 +458,8 @@
         "gfs_seamless",
         "ecmwf_ifs",
         "geosphere_arome_austria",
-        "cima_wrf_da_ita",
-        "ecmwf_ifs025"
+        "ecmwf_ifs025",
+        "cima_wrf_da_ita"
       ]
     },
     "Celje": {
@@ -580,8 +580,8 @@
         "precipitation": [
           "ecmwf_ifs",
           "chmi_aladin_central_europe_2km",
-          "italia_meteo_arpae_icon_2i",
           "ecmwf_ifs025",
+          "italia_meteo_arpae_icon_2i",
           "icon_eu",
           "meteoswiss_icon_ch1",
           "best_match",
@@ -659,8 +659,8 @@
           "meteoswiss_icon_ch1",
           "italia_meteo_arpae_icon_2i",
           "icon_d2",
-          "dmi_harmonie_arome_europe",
           "icon_eu",
+          "dmi_harmonie_arome_europe",
           "gfs_seamless",
           "chmi_aladin_central_europe_2km",
           "ecmwf_ifs025",
@@ -682,8 +682,8 @@
           "ecmwf_ifs",
           "dmi_harmonie_arome_europe",
           "meteoswiss_icon_ch1",
-          "icon_d2",
           "cima_wrf_da_ita",
+          "icon_d2",
           "cima_wrf_ol",
           "ecmwf_ifs025",
           "italia_meteo_arpae_icon_2i",
@@ -742,8 +742,8 @@
           "icon_eu",
           "ecmwf_ifs",
           "best_match",
-          "italia_meteo_arpae_icon_2i",
           "ecmwf_ifs025",
+          "italia_meteo_arpae_icon_2i",
           "gfs_seamless",
           "meteoswiss_icon_ch1",
           "arso",
@@ -765,8 +765,8 @@
         "icon_eu",
         "meteoswiss_icon_ch1",
         "geosphere_arome_austria",
-        "icon_d2",
         "best_match",
+        "icon_d2",
         "dmi_harmonie_arome_europe",
         "italia_meteo_arpae_icon_2i",
         "cima_wrf_ol",
@@ -911,8 +911,8 @@
           "gfs_seamless",
           "ecmwf_ifs025",
           "meteoswiss_icon_ch1",
-          "chmi_aladin_central_europe_2km",
           "ecmwf_ifs",
+          "chmi_aladin_central_europe_2km",
           "italia_meteo_arpae_icon_2i",
           "arso"
         ]
@@ -1093,8 +1093,8 @@
           "italia_meteo_arpae_icon_2i",
           "ecmwf_ifs",
           "chmi_aladin_central_europe_2km",
-          "cima_wrf_ol",
           "ecmwf_ifs025",
+          "cima_wrf_ol",
           "arso",
           "gfs_seamless",
           "cima_wrf_da_ita"
@@ -1198,8 +1198,8 @@
         ],
         "precipitation": [
           "chmi_aladin_central_europe_2km",
-          "italia_meteo_arpae_icon_2i",
           "ecmwf_ifs",
+          "italia_meteo_arpae_icon_2i",
           "icon_eu",
           "meteoswiss_icon_ch1",
           "ecmwf_ifs025",
@@ -1439,8 +1439,8 @@
           "ecmwf_ifs",
           "dmi_harmonie_arome_europe",
           "gfs_seamless",
-          "cima_wrf_ol",
-          "cima_wrf_da_ita"
+          "cima_wrf_da_ita",
+          "cima_wrf_ol"
         ]
       },
       "11-48h": {
@@ -1549,8 +1549,8 @@
     "Vrhnika": {
       "1-10h": {
         "temperature": [
-          "meteoswiss_icon_ch1",
           "best_match",
+          "meteoswiss_icon_ch1",
           "icon_d2",
           "dmi_harmonie_arome_europe",
           "geosphere_arome_austria",
@@ -1687,8 +1687,8 @@
       "overall": [
         "icon_eu",
         "best_match",
-        "meteoswiss_icon_ch1",
         "dmi_harmonie_arome_europe",
+        "meteoswiss_icon_ch1",
         "icon_d2",
         "geosphere_arome_austria",
         "italia_meteo_arpae_icon_2i",
@@ -1765,8 +1765,8 @@
           "geosphere_arome_austria",
           "dmi_harmonie_arome_europe",
           "cima_wrf_ol",
-          "arso",
           "chmi_aladin_central_europe_2km",
+          "arso",
           "gfs_seamless",
           "ecmwf_ifs025",
           "ecmwf_ifs",
@@ -1850,8 +1850,8 @@
         "geosphere_arome_austria",
         "italia_meteo_arpae_icon_2i",
         "arso",
-        "cima_wrf_ol",
         "chmi_aladin_central_europe_2km",
+        "cima_wrf_ol",
         "gfs_seamless",
         "cima_wrf_da_ita",
         "ecmwf_ifs",
@@ -2405,8 +2405,8 @@
           "chmi_aladin_central_europe_2km",
           "best_match",
           "gfs_seamless",
-          "dmi_harmonie_arome_europe",
           "ecmwf_ifs025",
+          "dmi_harmonie_arome_europe",
           "arso",
           "ecmwf_ifs",
           "cima_wrf_ol",
@@ -2419,8 +2419,8 @@
           "italia_meteo_arpae_icon_2i",
           "best_match",
           "arso",
-          "ecmwf_ifs025",
           "ecmwf_ifs",
+          "ecmwf_ifs025",
           "chmi_aladin_central_europe_2km",
           "gfs_seamless",
           "meteoswiss_icon_ch1"
